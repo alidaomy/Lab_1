@@ -38,7 +38,7 @@ int checkworkshop() {
     while (true) {
         cin >> number;
         if (cin.fail() || number <= 0 || cin.peek() != '\n') {
-            cout << "Введите положительное целое число: ";
+            cout << "Введите положительное целое число:  ";
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
@@ -72,7 +72,7 @@ truba truba_cin() {
     cout << "Диаметр (мм)" << endl;
     T.diameter = check();
     cout << "Статус ремонта (0 - в ремонте, 1 - работает): ";
-    T.repair = checkrepair();
+    T.repair = !checkrepair();
     return T;
 }
 
