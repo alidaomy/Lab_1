@@ -3,6 +3,7 @@
 #include <string>
 #include <cctype>
 #include <limits>
+
 using namespace std;
 
 struct truba {
